@@ -1,0 +1,81 @@
+*** Using Compiler 'V6.24', folder: 'D:\mdkKeil\ARM\ARMCLANG\Bin'
+Build target '1103_UART_Mobile_Web'
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(7): warning: redefinition of typedef 's32' is a C11 feature [-Wtypedef-redefinition]
+    7 | typedef int32_t  s32;
+      |                  ^
+../Core/Inc\main.h(49): note: previous definition is here
+   49 | typedef int32_t  s32;
+      |                  ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(8): warning: redefinition of typedef 's16' is a C11 feature [-Wtypedef-redefinition]
+    8 | typedef int16_t s16;
+      |                 ^
+../Core/Inc\main.h(50): note: previous definition is here
+   50 | typedef int16_t s16;
+      |                 ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(9): warning: redefinition of typedef 's8' is a C11 feature [-Wtypedef-redefinition]
+    9 | typedef int8_t  s8;
+      |                 ^
+../Core/Inc\main.h(51): note: previous definition is here
+   51 | typedef int8_t  s8;
+      |                 ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(10): warning: redefinition of typedef 'vu32' is a C11 feature [-Wtypedef-redefinition]
+   10 | typedef __IO uint32_t  vu32;
+      |                        ^
+../Core/Inc\main.h(52): note: previous definition is here
+   52 | typedef __IO uint32_t  vu32;
+      |                        ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(11): warning: redefinition of typedef 'vu16' is a C11 feature [-Wtypedef-redefinition]
+   11 | typedef __IO uint16_t vu16;
+      |                       ^
+../Core/Inc\main.h(53): note: previous definition is here
+   53 | typedef __IO uint16_t vu16;
+      |                       ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(12): warning: redefinition of typedef 'vu8' is a C11 feature [-Wtypedef-redefinition]
+   12 | typedef __IO uint8_t  vu8;
+      |                       ^
+../Core/Inc\main.h(54): note: previous definition is here
+   54 | typedef __IO uint8_t  vu8;
+      |                       ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(13): warning: redefinition of typedef 'u32' is a C11 feature [-Wtypedef-redefinition]
+   13 | typedef uint32_t  u32;
+      |                   ^
+../Core/Inc\main.h(55): note: previous definition is here
+   55 | typedef uint32_t  u32;
+      |                   ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(14): warning: redefinition of typedef 'u16' is a C11 feature [-Wtypedef-redefinition]
+   14 | typedef uint16_t u16;
+      |                  ^
+../Core/Inc\main.h(56): note: previous definition is here
+   56 | typedef uint16_t u16;
+      |                  ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(15): warning: redefinition of typedef 'u8' is a C11 feature [-Wtypedef-redefinition]
+   15 | typedef uint8_t  u8;
+      |                  ^
+../Core/Inc\main.h(57): note: previous definition is here
+   57 | typedef uint8_t  u8;
+      |                  ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(16): warning: redefinition of typedef 'uc32' is a C11 feature [-Wtypedef-redefinition]
+   16 | typedef const uint32_t uc32;  /*!< Read Only */
+      |                        ^
+../Core/Inc\main.h(58): note: previous definition is here
+   58 | typedef const uint32_t uc32;  /*!< Read Only */
+      |                        ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(17): warning: redefinition of typedef 'uc16' is a C11 feature [-Wtypedef-redefinition]
+   17 | typedef const uint16_t uc16;  /*!< Read Only */
+      |                        ^
+../Core/Inc\main.h(59): note: previous definition is here
+   59 | typedef const uint16_t uc16;  /*!< Read Only */
+      |                        ^
+../Core/Src/app.c(21): warning: In file included from...../Core/Inc\lcd.h(18): warning: redefinition of typedef 'uc8' is a C11 feature [-Wtypedef-redefinition]
+   18 | typedef const uint8_t uc8;   /*!< Read Only */
+      |                       ^
+../Core/Inc\main.h(60): note: previous definition is here
+   60 | typedef const uint8_t uc8;   /*!< Read Only */
+      |                       ^
+12 warnings generated.
+compiling app.c...
+linking...
+Program Size: Code=21884 RO-data=13972 RW-data=56 ZI-data=1792  
+FromELF: creating hex file...
+"1103_UART_Mobile_Web\1103_UART_Mobile_Web.axf" - 0 Error(s), 12 Warning(s).
+Build Time Elapsed:  00:00:05
