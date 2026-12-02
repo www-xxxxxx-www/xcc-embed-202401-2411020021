@@ -1,0 +1,27 @@
+--cpu Cortex-M4.fp
+"08-10_02_PWM_BreathingLED\startup_stm32f407xx.o"
+"08-10_02_PWM_BreathingLED\main.o"
+"08-10_02_PWM_BreathingLED\gpio.o"
+"08-10_02_PWM_BreathingLED\tim.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_it.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_msp.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_tim.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_tim_ex.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_rcc.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_rcc_ex.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_flash.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_flash_ex.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_flash_ramfunc.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_gpio.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_dma_ex.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_dma.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_pwr.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_pwr_ex.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_cortex.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal.o"
+"08-10_02_PWM_BreathingLED\stm32f4xx_hal_exti.o"
+"08-10_02_PWM_BreathingLED\system_stm32f4xx.o"
+--strict --scatter "08-10_02_PWM_BreathingLED\08-10_02_PWM_BreathingLED.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "08-10_02_PWM_BreathingLED.map" -o 08-10_02_PWM_BreathingLED\08-10_02_PWM_BreathingLED.axf
